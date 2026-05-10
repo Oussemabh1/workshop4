@@ -1,0 +1,14 @@
+<div>
+    <p>Id : {{suggestion.id}}</p>
+    <p>Titre : {{suggestion.title}}</p>
+   <p id="category">Catégorie : {{suggestion.category}}</p>   
+   <p id="date">Date : {{suggestion.date | date}}</p>
+    <p>Description : {{suggestion.description}}</p>
+    <p [ngSwitch]="suggestion.status" id="status">Status :
+        <span *ngSwitchCase="'acceptee'" id="statusAcceptee">{{suggestion.status}}</span>
+        <span *ngSwitchCase="'refusee'" id="statusRefusee">{{suggestion.status}}</span>
+        <span *ngSwitchCase="'en_attente'" id="statusEnAttente">{{suggestion.status}}</span>
+    </p>
+    <p>Nombre des likes : {{suggestion.nbLikes}}</p>
+    <a routerLink="/suggestions">Retour à la liste des suggestions</a>
+</div>

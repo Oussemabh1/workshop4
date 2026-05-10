@@ -1,0 +1,80 @@
+
+
+        /* Conteneur du Formulaire */
+        .form-container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 500px;
+            margin-left: 30%;
+        }
+
+        /* Groupes de champs */
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        /* Libellés */
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #4a5568;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        /* Inputs, Textarea et Select */
+        input[type="text"],
+        input[type="date"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #cbd5e0;
+            border-radius: 6px;
+            font-size: 15px;
+            color: #2d3748;
+            box-sizing: border-box; /* Évite que le padding dépasse */
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: #4299e1;
+            box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.2);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        /* Bouton Soumettre */
+        .btn-submit {
+            background-color: #4299e1;
+            color: white;
+            padding: 10px 24px;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .btn-submit:hover {
+            background-color: #3182ce;
+        }
+
+        /* Style spécifique pour le champ en lecture seule ou pré-rempli */
+        .status-field {
+            background-color: #f7fafc;
+        }
+        .error {
+            color: #e53e3e;
+            font-size: 13px;
+            margin-top: 4px;
+        }

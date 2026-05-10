@@ -1,0 +1,33 @@
+div{
+    margin-top: 10px;
+    margin-left: 5%;
+    margin-right: 5%;
+    font-size: 20px;
+    box-shadow: rgb(202, 109, 109);
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0; /* Bordure légère grise */
+    border-radius: 12px;       /* Coins bien arrondis */
+    padding: 25px;
+    box-shadow: 0 2px 8px  rgb(50, 163, 211); /* Ombre douce */
+
+}
+
+#statusAcceptee {
+    color: green;
+    font-weight: bold;
+    
+}
+#statusRefusee {
+    color: rgb(202, 109, 109);
+    font-weight: bold;
+}
+#statusEnAttente {
+    color: rgb(202, 202, 109);
+    font-weight: bold;
+
+}
+a{
+    color: #a72828;
+    text-decoration: none;
+    margin-left: 80%;
+}

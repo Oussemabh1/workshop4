@@ -1,0 +1,30 @@
+<button class="ajouterS" (click)="showForm()">ajouter suggestion</button>
+<h1>liste des suggestions</h1>
+<input type="text" placeholder="Rechercher une suggestion..." 
+[(ngModel)]="searchTerm"
+(input)="rechercher()"><br/><br/>
+<div *ngFor="let suggestion of myList">
+  <h2>{{suggestion.title}}</h2>
+  <p ><span id="category">{{suggestion.category}}</span>   <span id="date">{{suggestion.date | date}}</span> </p>
+  <p>{{suggestion.description}}</p>
+  <p>{{suggestion.date | date}}</p>
+  <p [ngSwitch]="suggestion.status" id="status">
+    <span *ngSwitchCase="'acceptee'" id="statusAcceptee">{{suggestion.status}}</span>
+    <span *ngSwitchCase="'refusee'" id="statusRefusee">{{suggestion.status}}</span>
+    <span *ngSwitchCase="'en_attente'" id="statusEnAttente">{{suggestion.status}}</span>
+  </p>
+  <p *ngIf="suggestion.status === 'acceptee'">
+    <button class="btn btn-like" (click)="onLike(suggestion)">
+      <span class="icon">👍</span> Like {{suggestion.nbLikes}}
+    </button>
+<button class="btn btn-fav" (click)="ajouterAuxFavoris(suggestion)">
+    <span class="icon-heart">
+        {{ favoris.includes(suggestion) ? '❤️' : '♡' }}
+    </span> 
+    {{ favoris.includes(suggestion) ? 'Dans les favoris' : 'Ajouter aux favoris' }}
+</button>
+</p>
+<button class="btn btn-details" (click)="showDetails(suggestion)">
+Details
+</button>
+</div>

@@ -1,0 +1,154 @@
+
+h1{
+    text-align: center;
+    margin-top: 40px;
+}
+
+
+
+input[type="text"] {
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    width: 80%;
+    font-size: 16px;
+}
+
+
+
+div {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0; /* Bordure légère grise */
+    border-radius: 12px;       /* Coins bien arrondis */
+    padding: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); /* Ombre douce */
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 5px;
+    width: 80%;
+    margin: 20px auto;
+    box-shadow: #ccc;
+}
+
+/* Styles communs */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            height: 40px;
+            transition: opacity 0.2s;
+            border: 1px solid transparent;
+            text-decoration: none;
+            margin-right: 5px;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+        /* Bouton Like (Bleu) */
+        .btn-like {
+            background-color: #007bff;
+            color: white;
+            border: none;
+        }
+
+        .btn-like .icon {
+            margin-right: 8px;
+            font-size: 16px;
+        }
+
+        /* Bouton Favoris (Blanc/Gris) */
+        .btn-fav {
+            background-color: #f8f9fa;
+            color: #333;
+            border: 1px solid #ddd;
+        }
+
+        .btn-fav .icon-heart {
+            margin-right: 8px;
+            color: #555;
+            font-size: 18px;
+        }
+
+
+
+p {
+    margin: 5px 0;
+    font-size: 18px;
+ 
+    
+}
+
+
+
+
+#status > * {
+    padding: 5px;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+
+#category {
+    font-style: italic;
+    color: blue;
+    margin-right: 5%;
+}
+
+
+
+
+#date {
+    font-style: italic;
+    color: gray;
+}
+
+
+
+
+
+#statusAcceptee {
+    background-color: green;
+    font-weight: bold;
+    
+}
+
+
+
+#statusRefusee {
+    background-color: rgb(202, 109, 109);
+    font-weight: bold;
+}
+#statusEnAttente {
+    background-color: rgb(202, 202, 109);
+    font-weight: bold;
+}
+
+
+.btn-details {
+    background-color: #287ba7;
+    color: white;
+    border: none;
+    margin-top: 10px;
+}
+.ajouterS {
+    background-color: #38220664;
+    font-size: 18px;
+    color: white;
+    padding: 1%;
+    border-radius: 5px;
+    border-color: #ddd;
+    margin-top: 10px;
+    margin-left: 5%;
+}

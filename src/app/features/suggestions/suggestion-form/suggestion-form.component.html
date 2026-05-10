@@ -1,0 +1,53 @@
+<form [formGroup]="suggestion"  class="form-container">
+  
+  <div class="form-group">
+    <label>Titre :</label>
+    <input type="text" formControlName="title">
+    
+      <small class="error" *ngIf="(suggestion.get('title')?.touched && suggestion.get('title')?.errors?.['required'])">Le titre est obligatoire.</small>
+    
+     
+      <small class="error" *ngIf="(suggestion.get('title')?.touched && suggestion.get('title')?.errors?.['minlength'])">Le titre doit contenir au moins 5 caractères.</small>
+    
+     
+      <small class="error" *ngIf="(suggestion.get('title')?.touched && suggestion.get('title')?.errors?.['pattern'])">Doit commencer par une majuscule et ne contenir que des lettres.</small>
+    
+  </div>
+
+  <!-- Description -->
+  <div class="form-group">
+    <label>Description :</label>
+    <textarea formControlName="description"></textarea>
+    
+      <small class="error" *ngIf="(suggestion.get('description')?.touched && suggestion.get('description')?.errors?.['required'])">La description est obligatoire.</small>
+    
+      <small class="error" *ngIf="(suggestion.get('description')?.touched && suggestion.get('description')?.errors?.['minlength'])">Minimum 30 caractères requis.</small>
+    
+  </div>
+
+  <div class="form-group">
+    <label>Catégorie :</label>
+    <select formControlName="category">
+      <option [ngValue]="null" disabled>-- Sélectionnez une catégorie --</option>
+      <option  *ngFor="let cat of categories" [value]="cat">{{ cat }}</option>
+    </select>
+
+    <small class="error" *ngIf="(suggestion.get('category')?.touched && suggestion.get('category')?.invalid)">Veuillez choisir une catégorie.</small>
+    
+  </div>
+
+  <div class="form-group">
+     <label>Date :</label>
+     <input type="text" formControlName="date" readonly>
+  </div>
+
+  <div class="form-group">
+     <label>Status :</label>
+     <input type="text" formControlName="status" readonly>
+  </div>
+
+  <button  [disabled]="!suggestion.valid" class="btn-submit" (click)="add(suggestion.value)">
+    Ajouter la suggestion
+  </button>
+
+</form>
